@@ -1,0 +1,10 @@
+{
+  "description": "A community chat and voice platform for Indonesian student groups to share messages, files, and calls, manage channels, and stay connected.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
