@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-50%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 RuangIlkom 是一个印尼语（Bahasa Indonesia）大学计算机系社区聊天室 UI 原型：类 Discord 三栏布局——服务器/空间列表（Ilkom 25、Tim Proyek、Komunitas Game）、频道侧栏（umum/pengumuman/tugas-kuliah/mabar）、消息主区，含回复、置顶、表情反应、投票、文件附件、任务板、语音房间与成员列表。全部数据为硬编码演示种子，纯前端无后端。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
