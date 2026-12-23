@@ -24,6 +24,21 @@
 
 RuangIlkom 是一个印尼语（Bahasa Indonesia）大学计算机系社区聊天室 UI 原型：类 Discord 三栏布局——服务器/空间列表（Ilkom 25、Tim Proyek、Komunitas Game）、频道侧栏（umum/pengumuman/tugas-kuliah/mabar）、消息主区，含回复、置顶、表情反应、投票、文件附件、任务板、语音房间与成员列表。全部数据为硬编码演示种子，纯前端无后端。React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **三栏社区布局**（`src/App.tsx`）：空间（含未读角标）→ 频道（带主题描述）→ 消息区，移动端可折叠侧栏，`lang="id"` 全印尼语界面。
