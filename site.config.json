@@ -1,10 +1,15 @@
 {
-  "description": "A community chat and voice platform for Indonesian student groups to share messages, files, and calls, manage channels, and stay connected.",
+  "description": "面向学生群体的社区聊天与语音平台，支持消息、文件与通话。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "RuangIlkom · YYC³ 社区聊天",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
