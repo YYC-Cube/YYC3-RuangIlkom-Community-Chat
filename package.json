@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-ruangilkom-community-chat", "ai-family", "chat", "community", "coverage-gated", "messaging", "realtime", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
